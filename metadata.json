@@ -1,0 +1,5 @@
+{
+  "name": "VeriGörsel - AI Chart Studio",
+  "description": "Akıllı veri görselleştirme aracı. CSV, JSON veya resim yükleyerek Gemini AI destekli dinamik grafikler oluşturun.",
+  "requestFramePermissions": []
+}
