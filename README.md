@@ -1,20 +1,11 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# VeriGörsel Studio
+A React and TypeScript charting interface developed with Google AI Studio. Follow a visualization from [App.tsx](App.tsx) through the [Gemini service](services/geminiService.ts) to [ChartRenderer](components/ChartRenderer.tsx).
 
-# Run and deploy your AI Studio app
+## Local setup
+1. Install Node.js and run `npm install`.
+2. Set `GEMINI_API_KEY` in an untracked `.env.local` for local experiments.
+3. Run `npm run dev` and open the Vite address.
 
-This contains everything you need to run your app locally.
+Use synthetic data for experiments. Keep API credentials out of public client bundles and route model requests through a server before public deployment.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1rcTFKgDJt3PNqsTHEWT7WZw9bflAzz3z
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+[Original AI Studio project](https://ai.studio/apps/drive/1rcTFKgDJt3PNqsTHEWT7WZw9bflAzz3z)
